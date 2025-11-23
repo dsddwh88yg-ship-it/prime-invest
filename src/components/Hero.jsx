@@ -4,13 +4,13 @@ const Hero = () => {
       <div className="container hero__content">
         <div className="hero__text">
           <p className="overline">Прайм Инвест</p>
-          <h1>Инвестиционные проекты под ключ</h1>
+          <h1>Строим комфортные и надежные дома под ключ</h1>
           <p className="hero__subtitle">
-            Мы соединяем капитал и перспективные идеи, создавая устойчивые инвестиционные решения для бизнеса и
-            частных клиентов.
+            От проекта до дома вашей мечты — мы возьмем на себя все этапы строительства по фиксированной смете без
+            каких-либо скрытых платежей.
           </p>
           <div className="hero__actions">
-            <a className="button" href="#contacts">Связаться с нами</a>
+            <a className="button" href="#contacts">Расчет стоимости строительства</a>
             <a className="button button--ghost" href="#portfolio">Портфолио проектов</a>
           </div>
         </div>
